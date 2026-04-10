@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Guru ka Langar — ਗੁਰੂ ਕਾ ਲੰਗਰ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+  <!-- Google Translate -->
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement(
+        {
+          pageLanguage: 'en',
+          includedLanguages: 'en,hi,pa',
+          layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+          autoDisplay: false,
+        },
+        'google_translate_element'
+      );
+    }
+  </script>
+  <script type="text/javascript"
+    src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+  </script>
+
+  <style>
+    /* Hide Google Translate toolbar banner at top */
+    .goog-te-banner-frame,
+    .goog-te-balloon-frame { display: none !important; }
+    body { top: 0 !important; }
+
+    /* Style the translate widget container */
+    #google_translate_element {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    /* Style the select dropdown */
+    #google_translate_element .goog-te-gadget {
+      font-family: 'Poppins', sans-serif !important;
+      font-size: 0 !important; /* hide "Powered by" text */
+      color: transparent;
+    }
+    #google_translate_element .goog-te-gadget-simple {
+      background: transparent !important;
+      border: none !important;
+      padding: 0 !important;
+      font-size: 0 !important;
+    }
+    #google_translate_element .goog-te-menu-value {
+      display: none !important;
+    }
+
+    /* The actual select dropdown we show via our custom UI */
+    .goog-te-combo {
+      font-family: 'Poppins', sans-serif !important;
+      font-size: 13px !important;
+      font-weight: 700 !important;
+      padding: 6px 10px !important;
+      border-radius: 10px !important;
+      border: 1.5px solid #EDE3D6 !important;
+      background: #fff !important;
+      color: #1A1A2E !important;
+      cursor: pointer !important;
+      outline: none !important;
+      appearance: auto !important;
+      -webkit-appearance: auto !important;
+    }
+    .goog-te-combo:focus {
+      border-color: #FF6B00 !important;
+    }
+
+    /* Remove the Google branding icon */
+    .goog-te-gadget img { display: none !important; }
+    .goog-logo-link     { display: none !important; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
